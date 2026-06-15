@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saagise ülesanded | Keemia simulatsioon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="hero">
+      <p class="eyebrow">Keemia • 8.–9. klass • arvutusülesanded</p>
+      <h1>Saagise ülesanded</h1>
+      <p class="lead">
+        Uuri, miks tegelikus katses saadakse sageli vähem saadust kui reaktsioonivõrrandi järgi teoreetiliselt peaks tekkima.
+        Harjuta saagise, kao, teoreetilise koguse ja vajaliku lähteaine arvutamist.
+      </p>
+      <div class="hero-actions">
+        <a href="#simulatsioon" class="button primary">Ava simulatsioon</a>
+        <a href="#ulesanded" class="button secondary">Harjuta etapiviisiliselt</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="top-nav" aria-label="Lehe osad">
+    <a href="#avaleht">Avaleht</a>
+    <a href="#teooria">Teooria</a>
+    <a href="#simulatsioon">Simulatsioon</a>
+    <a href="#naited">Elulised näited</a>
+    <a href="#ulesanded">Ülesanded</a>
+    <a href="#tunnikontroll">Tunnikontroll</a>
+    <a href="#kokkuvote">Kokkuvõte</a>
+  </nav>
+
+  <main>
+    <section id="avaleht" class="card">
+      <div class="section-title">
+        <p class="eyebrow">Avaleht</p>
+        <h2>Mida sa uurid?</h2>
+      </div>
+      <p>
+        Selles õppesimulatsioonis võrdled <strong>teoreetiliselt arvutatud saaduse kogust</strong> ja
+        <strong>tegelikult saadud saaduse kogust</strong>. Nende suhe annab reaktsiooni saagise.
+      </p>
+      <div class="goal-grid">
+        <article>
+          <h3>Õpieesmärgid</h3>
+          <ul>
+            <li>Selgitad mõisteid <strong>saagis</strong>, <strong>kadu</strong>, <strong>teoreetiline kogus</strong> ja <strong>tegelik kogus</strong>.</li>
+            <li>Arvutad saagise protsenti massi, ainehulga või gaasi ruumala kaudu.</li>
+            <li>Kasutad reaktsioonivõrrandi kordajaid moolsuhte leidmiseks.</li>
+            <li>Teed ühikute teisendusi: g, kg, mol, kmol, dm³ ja m³.</li>
+            <li>Oskad põhjendada, miks tegelikus protsessis on saagis sageli alla 100%.</li>
+          </ul>
+        </article>
+        <article class="note">
+          <h3>Õppemudeli idee</h3>
+          <p>
+            Simulatsioon näitab arvutuskäiku lihtsustatud kujul: eeldame, et reaktsioonivõrrand on tasakaalus,
+            üks lähteaine määrab saaduse koguse ning gaaside korral kasutatakse normaaltingimuste molaarruumala
+            <strong>Vm = 22,4 dm³/mol</strong>.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="teooria" class="card">
+      <div class="section-title">
+        <p class="eyebrow">Teooria</p>
+        <h2>Põhimõisted, valemid ja ühikud</h2>
+      </div>
+
+      <div class="theory-grid">
+        <article>
+          <h3>Põhimõisted</h3>
+          <dl class="concepts">
+            <dt>Teoreetiline kogus</dt>
+            <dd>Kogus, mis peaks tekkima reaktsioonivõrrandi järgi ideaalsetes tingimustes.</dd>
+            <dt>Tegelik kogus</dt>
+            <dd>Kogus, mis katses või tööstusprotsessis päriselt saadakse.</dd>
+            <dt>Saagis</dt>
+            <dd>Tegelikult saadud koguse protsent teoreetiliselt arvutatud kogusest.</dd>
+            <dt>Kadu</dt>
+            <dd>Osa saadusest, mida ei saada kätte. Lihtsas mudelis: <strong>P(kadu) = 100% − P(saagis)</strong>.</dd>
+          </dl>
+        </article>
+
+        <article class="formula-card">
+          <h3>Põhivalemid</h3>
+          <p class="formula">P(saagis) = tegelik kogus / teoreetiline kogus × 100%</p>
+          <p class="formula">tegelik kogus = teoreetiline kogus × P(saagis) / 100</p>
+          <p class="formula">teoreetiline kogus = tegelik kogus × 100 / P(saagis)</p>
+          <p class="formula">n = m / M</p>
+          <p class="formula">V = n × Vm</p>
+          <p class="small">
+            Sama loogikat võib kasutada massi, ainehulga või gaasi ruumala korral, kuid ühikud peavad olema omavahel kooskõlas.
+          </p>
+        </article>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Suurused ja ühikud</caption>
+          <thead>
+            <tr>
+              <th>Suurus</th>
+              <th>Tähis</th>
+              <th>Tüüpiline ühik</th>
+              <th>Milleks kasutatakse?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>mass</td>
+              <td>m</td>
+              <td>g, kg</td>
+              <td>lähteaine või saaduse koguse leidmiseks</td>
+            </tr>
+            <tr>
+              <td>ainehulk</td>
+              <td>n</td>
+              <td>mol, kmol</td>
+              <td>moolsuhete kasutamiseks</td>
+            </tr>
+            <tr>
+              <td>molaarmass</td>
+              <td>M</td>
+              <td>g/mol, kg/kmol</td>
+              <td>massi ja ainehulga teisendamiseks</td>
+            </tr>
+            <tr>
+              <td>gaasi ruumala</td>
+              <td>V</td>
+              <td>dm³, m³</td>
+              <td>gaasilise saaduse koguse leidmiseks</td>
+            </tr>
+            <tr>
+              <td>molaarruumala normaaltingimustel</td>
+              <td>Vm</td>
+              <td>22,4 dm³/mol</td>
+              <td>gaasi ainehulga ja ruumala seostamiseks</td>
+            </tr>
+            <tr>
+              <td>saagis</td>
+              <td>P(saagis)</td>
+              <td>%</td>
+              <td>tegeliku ja teoreetilise koguse võrdlemiseks</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="method card-soft">
+        <h3>Üldine lahendusskeem</h3>
+        <ol>
+          <li>Kirjuta välja antud suurused koos ühikutega.</li>
+          <li>Leia lähteaine või saaduse ainehulk valemiga <strong>n = m / M</strong> või <strong>n = V / Vm</strong>.</li>
+          <li>Kasuta tasakaalustatud reaktsioonivõrrandi kordajaid ehk moolsuhet.</li>
+          <li>Arvuta teoreetiline kogus.</li>
+          <li>Võrdle tegeliku kogusega või korruta saagise protsendiga.</li>
+          <li>Kontrolli, et vastusel on õige ühik ja mõistlik suurus.</li>
+        </ol>
+      </div>
+
+      <div class="warning">
+        <h3>Mudeli piirangud ja lihtsustused</h3>
+        <p>
+          See õppemudel ei arvesta kõrvalreaktsioone, tasakaalureaktsioone, reagentide puhtust, lahuse kontsentratsiooni,
+          temperatuuri ja rõhu täpset mõju ega mõõtevigu. Kui ülesandes on öeldud „normaaltingimustel“, kasutame
+          <strong>Vm = 22,4 dm³/mol</strong>. Päris labori- ja tööstusprotsessides võib saagis sõltuda väga paljudest teguritest.
+        </p>
+      </div>
+    </section>
+
+    <section id="simulatsioon" class="card">
+      <div class="section-title">
+        <p class="eyebrow">Interaktiivne simulatsioon</p>
+        <h2>Muuda lähteandmeid ja jälgi arvutuskäiku</h2>
+      </div>
+
+      <div class="sim-layout">
+        <div class="controls-panel">
+          <label for="reactionSelect">Reaktsioon</label>
+          <select id="reactionSelect" aria-label="Vali reaktsioon"></select>
+
+          <label for="modeSelect">Ülesande tüüp</label>
+          <select id="modeSelect" aria-label="Vali ülesande tüüp">
+            <option value="actual">Arvuta tegelik saaduse kogus saagise põhjal</option>
+            <option value="yield">Arvuta saagise protsent tegeliku koguse põhjal</option>
+            <option value="required">Arvuta vajalik lähteaine kogus soovitud saaduse jaoks</option>
+          </select>
+
+          <div id="actualInputs" class="input-group">
+            <label for="reactantMass">Lähteaine mass, g</label>
+            <input id="reactantMass" type="range" min="1" max="1000" step="1" value="250" />
+            <div class="value-row">
+              <input id="reactantMassNumber" type="number" min="0.01" step="0.01" value="250" aria-label="Lähteaine mass grammides" />
+              <span>g</span>
+            </div>
+
+            <label for="yieldPercent">Saagis, %</label>
+            <input id="yieldPercent" type="range" min="1" max="100" step="1" value="75" />
+            <div class="value-row">
+              <input id="yieldPercentNumber" type="number" min="1" max="100" step="0.1" value="75" aria-label="Saagise protsent" />
+              <span>%</span>
+            </div>
+          </div>
+
+          <div id="yieldInputs" class="input-group hidden">
+            <label for="yieldReactantMass">Lähteaine mass, g</label>
+            <input id="yieldReactantMass" type="range" min="1" max="1000" step="1" value="250" />
+            <div class="value-row">
+              <input id="yieldReactantMassNumber" type="number" min="0.01" step="0.01" value="250" aria-label="Lähteaine mass saagise arvutamisel" />
+              <span>g</span>
+            </div>
+
+            <label for="actualProductMass">Tegelik saaduse mass, g</label>
+            <input id="actualProductMass" type="range" min="0" max="1000" step="1" value="180" />
+            <div class="value-row">
+              <input id="actualProductMassNumber" type="number" min="0" step="0.01" value="180" aria-label="Tegelik saaduse mass grammides" />
+              <span>g</span>
+            </div>
+          </div>
+
+          <div id="requiredInputs" class="input-group hidden">
+            <label for="desiredProductMass">Soovitud tegelik saaduse mass, g</label>
+            <input id="desiredProductMass" type="range" min="1" max="1000" step="1" value="500" />
+            <div class="value-row">
+              <input id="desiredProductMassNumber" type="number" min="0.01" step="0.01" value="500" aria-label="Soovitud saaduse mass grammides" />
+              <span>g</span>
+            </div>
+
+            <label for="requiredYieldPercent">Saagis, %</label>
+            <input id="requiredYieldPercent" type="range" min="1" max="100" step="1" value="70" />
+            <div class="value-row">
+              <input id="requiredYieldPercentNumber" type="number" min="1" max="100" step="0.1" value="70" aria-label="Saagis vajaliku lähteaine arvutamisel" />
+              <span>%</span>
+            </div>
+          </div>
+
+          <button id="resetButton" class="button secondary full" type="button">Taasta algväärtused</button>
+        </div>
+
+        <div class="visual-panel">
+          <div class="reaction-box">
+            <span id="reactionEquation">FeS₂ → 2SO₃</span>
+          </div>
+
+          <div class="beaker-area" aria-label="Saagise visuaalne mudel">
+            <div class="beaker">
+              <div id="theoreticalFill" class="fill theoretical"></div>
+              <span>teoreetiline</span>
+            </div>
+            <div class="beaker">
+              <div id="actualFill" class="fill actual"></div>
+              <span>tegelik</span>
+            </div>
+            <div class="loss-cloud" id="lossCloud">kadu</div>
+          </div>
+
+          <div class="result-grid">
+            <article>
+              <p>Teoreetiline saadus</p>
+              <strong id="theoreticalResult">–</strong>
+            </article>
+            <article>
+              <p>Tegelik saadus / saagis</p>
+              <strong id="actualResult">–</strong>
+            </article>
+            <article>
+              <p>Kadu</p>
+              <strong id="lossResult">–</strong>
+            </article>
+          </div>
+
+          <div class="steps" id="calculationSteps"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="naited" class="card">
+      <div class="section-title">
+        <p class="eyebrow">Elulised näited</p>
+        <h2>Kus saagist päriselus vaja läheb?</h2>
+      </div>
+      <div id="examplesGrid" class="example-grid"></div>
+    </section>
+
+    <section id="ulesanded" class="card">
+      <div class="section-title">
+        <p class="eyebrow">Harjutusülesanded</p>
+        <h2>Etapiviisiline harjutamine</h2>
+      </div>
+      <p>
+        Iga ülesanne on jagatud väikesteks sammudeks. Kontrolli vahevastuseid kohe, et näha, kus arvutuskäigus tekib viga.
+        Arvulistes vastustes kasuta vajadusel koma või punkti; ühikut ei pea sisestama.
+      </p>
+      <div id="tasksContainer"></div>
+    </section>
+
+    <section id="tunnikontroll" class="card">
+      <div class="section-title">
+        <p class="eyebrow">Tunnikontroll</p>
+        <h2>Kontrolli, kas oskad saagise ülesandeid lahendada</h2>
+      </div>
+      <p>
+        Tunnikontrollis on valikvastused, lühivastused, arvutusülesanded ja mõisteküsimused.
+        Iga vastuse järel saad tagasisidet. Lõpus kuvatakse punktisumma ja soovitus.
+      </p>
+      <div id="quizContainer"></div>
+      <div class="quiz-actions">
+        <button id="checkQuizButton" class="button primary" type="button">Kontrolli tunnikontrolli</button>
+        <button id="resetQuizButton" class="button secondary" type="button">Tühjenda vastused</button>
+      </div>
+      <div id="quizSummary" class="summary-box hidden"></div>
+    </section>
+
+    <section id="kokkuvote" class="card">
+      <div class="section-title">
+        <p class="eyebrow">Kokkuvõte</p>
+        <h2>Peamine järeldus</h2>
+      </div>
+      <p>
+        Saagise ülesannetes on kõige tähtsam eristada <strong>teoreetilist kogust</strong> ja <strong>tegelikku kogust</strong>.
+        Kui saagis on alla 100%, saadakse tegelikult vähem saadust või tuleb soovitud saaduse saamiseks võtta rohkem lähteainet.
+      </p>
+      <div class="summary-cards">
+        <article>
+          <h3>Pea meeles</h3>
+          <p>Saagis = tegelik kogus / teoreetiline kogus × 100%.</p>
+        </article>
+        <article>
+          <h3>Arvutuse süda</h3>
+          <p>Reaktsioonivõrrandi kordajad annavad moolsuhte.</p>
+        </article>
+        <article>
+          <h3>Ühikud</h3>
+          <p>Massi ja ainehulga seob n = m / M, gaasi ruumala ja ainehulga seob V = n × Vm.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Õppesimulatsioon töötab ilma interneti ja väliste teekideta. Koostatud keemia saagise ülesannete harjutamiseks.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
